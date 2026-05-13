@@ -11,7 +11,7 @@ clf = pickle.load(open("models/clf.pkl", "rb"))
 def home():
     return render_template("index.html")
 
-# Web prediction
+# Web  prediction
 @app.route("/predict", methods=["POST"])
 def predict():
     email = request.form.get("content")
